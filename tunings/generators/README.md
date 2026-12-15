@@ -1,5 +1,7 @@
 # Guitar tunings reference generator
 
+[Back to the tunings README](../README.md)
+
 Creates the six-page tuning reference as a printable PDF. It includes the standard, all-fourths, drop, Josh Homme and Stephen Carpenter tunings, interval tables, scale relationships and linked artist sources.
 
 ## Run

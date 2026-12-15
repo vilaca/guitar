@@ -1,5 +1,14 @@
 # Guitar
 
+Practice PDFs, tuning references and instrument notes. Each folder has its own README.
+
+| Folder | Content |
+| --- | --- |
+| [scales](scales/README.md) | Seven-string scale guides, fretboard maps, playing glossary |
+| [chords](chords/README.md) | Two- to four-note shapes on strings 6 to 3 |
+| [tunings](tunings/README.md) | Tunings reference |
+| [guitars](guitars/README.md) | Instrument notes, comparison and manuals |
+
 ## Practice PDFs
 
 The four scale guides use seven-string B standard (B E A D G B E). Each has the same 14-page layout: scale map, guitar patterns, piano voicings and practice loops by genre.
@@ -9,7 +18,9 @@ The four scale guides use seven-string B standard (B E A D G B E). Each has the 
 - [B♭ dominant bebop with a G-centred riff](scales/pdfs/b_flat_dominant_bebop_7_string_and_piano.pdf)
 - [E minor pentatonic](scales/pdfs/e_minor_pentatonic_7_string_and_piano.pdf)
 - [Fretboard maps](scales/pdfs/fretboard_maps_7_string_standard.pdf) — frets 0-24 for B Phrygian dominant, B Phrygian and B minor pentatonic, with the diagonal route.
+- [A minor blues funk fretboard map](scales/pdfs/A-Minor-Blues-Funk-Fretboard-Map.pdf)
 - [Playing glossary](scales/pdfs/playing_glossary.pdf) — rhythm and production terms used in the guides.
+- [Guitar shapes reference](chords/guitar-shapes-reference.pdf) — 31 two- to four-note shapes on strings 6 to 3, with a practice routine.
 - [Guitar tunings reference](tunings/pdfs/guitar_tunings_reference.pdf) — standard, all-fourths and drop tunings, with Josh Homme and Stephen Carpenter examples.
 
 ## Instruments and manuals
@@ -24,6 +35,6 @@ The four scale guides use seven-string B standard (B E A D G B E). Each has the 
 
 ## Rebuild the PDFs
 
-Follow the [scale and glossary instructions](scales/generators/README.md) or the [tuning reference instructions](tunings/generators/README.md). Copy the generated PDFs into the corresponding `pdfs/` folder to publish an update.
+Follow the [scale and glossary instructions](scales/generators/README.md) or the [tuning reference instructions](tunings/generators/README.md). Copy the generated PDFs into the corresponding `pdfs/` folder to publish an update. The chords PDF and the A minor blues map have no generator in this repository.
 
 Review decisions for the [scales](scales/fixes.md) and [tunings](tunings/fixes.md).

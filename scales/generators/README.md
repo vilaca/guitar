@@ -1,6 +1,8 @@
 # Music PDF generators
 
-Standalone generators for the four scale guides and their shared playing glossary.
+[Back to the scales README](../README.md)
+
+Standalone generators for the four scale guides, the fretboard maps and their shared playing glossary.
 
 | Script | Guide | Pages |
 | --- | --- | --- |
@@ -10,6 +12,7 @@ Standalone generators for the four scale guides and their shared playing glossar
 | `generate_b_flat_dominant_bebop.py` | Bb dominant bebop, G-centred riff, guitar/piano, 45 progressions | 14 |
 | `generate_e_minor_pentatonic.py` | E minor pentatonic, guitar/piano, 46 progressions | 14 |
 | `generate_playing_glossary.py` | Shared rhythm and production terms | 1 |
+| `generate_all.py` | Runs all six scripts above into one output directory | — |
 
 ## Requirements
 
