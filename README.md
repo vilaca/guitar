@@ -35,6 +35,6 @@ The four scale guides use seven-string B standard (B E A D G B E). Each has the 
 
 ## Rebuild the PDFs
 
-Follow the [scale and glossary instructions](scales/generators/README.md) or the [tuning reference instructions](tunings/generators/README.md). Copy the generated PDFs into the corresponding `pdfs/` folder to publish an update. The chords PDF and the A minor blues map have no generator in this repository.
+Follow the [scale and glossary instructions](scales/generators/README.md), the [chord shapes instructions](chords/generators/README.md) or the [tuning reference instructions](tunings/generators/README.md). Copy the generated PDFs into the corresponding `pdfs/` folder (the chords PDF sits directly in `chords/`) to publish an update. The A minor blues map has no generator in this repository.
 
 Review decisions for the [scales](scales/fixes.md) and [tunings](tunings/fixes.md).

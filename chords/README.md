@@ -6,14 +6,14 @@
 
 | Page | Content |
 | --- | --- |
-| 1 | Ascending frets: two- and three-note shapes (tritone, power chord, minor sixth, b9 colours) |
+| 1 | Ascending frets: two- and three-note shapes (tritone, power chord, minor sixth, b9 colors) |
 | 2 | Level frets (small barres) and a wider Asus2 stretch |
-| 3 | Backward reaches: major and minor thirds, A7 and Amaj7 without the third |
+| 3 | Backward reaches: major and minor thirds, A7 and Amaj7 without the third, and the one-fret changes between them |
 | 4 | Skipped string 5: major, minor, 7, m7, maj7 and 7sus4 without the fifth |
-| 5 | Triads, including D major and D minor over an A bass |
+| 5 | Triads, including D major and D minor over an A bass, and how the four relate |
 | 6 | Optional four-string chords: A, Am, Asus4, A7, Am7, Amaj7 |
 | 7 | Five-minute practice routine and transposition notes |
 
 Each diagram shows fret numbers, interval dots (R, 3, b7 and so on), note names and suggested fingers.
 
-There is no generator for this PDF yet and it carries no document metadata. Unlike the scale and tuning guides, it cannot be rebuilt from this repository.
+- [Generator and rebuild instructions](generators/README.md)
