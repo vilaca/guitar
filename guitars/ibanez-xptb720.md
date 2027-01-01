@@ -98,7 +98,7 @@ Factory tuning from the page is **A standard**, thickest to thinnest: A D G C F 
 
 The page gives note names only. The octave numbers are assumed from the usual 7-string register.
 
-**Current tuning (not from the page):** G standard, G C F Bb Eb G C, intervals 5-5-5-5-4-5. That is a whole tone below factory. At the same string gauges, a lower pitch on the same 25.5" scale means lower tension. See `comparison.md` for estimated numbers on the plain strings.
+**Current tuning (not from the page):** G standard, G C F Bb Eb G C, intervals 5-5-5-5-4-5. That is a whole tone below factory. At the same string gauges, a lower pitch on the same 25.5" scale means lower tension. See `comparison.md` for estimated numbers on the plain strings, and [`string-packs.md`](string-packs.md) for the string packs on hand and tension estimates for G standard, drop F and drop A.
 
 ## Parts catalogue
 

@@ -7,7 +7,7 @@ Practice PDFs, tuning references and instrument notes. Each folder has its own R
 | [scales](scales/README.md) | Seven-string scale guides, fretboard maps, playing glossary |
 | [chords](chords/README.md) | Two- to four-note shapes on strings 6 to 3 |
 | [tunings](tunings/README.md) | Tunings reference |
-| [guitars](guitars/README.md) | Instrument notes, comparison and manuals |
+| [guitars](guitars/README.md) | Instrument notes, comparison, string packs and manuals |
 
 ## Practice PDFs
 
@@ -31,7 +31,7 @@ The four scale guides use seven-string B standard (B E A D G B E). Each has the 
 | [Solar A1.7ROP-29+](guitars/solar-a1.7rop-29.md) | — |
 | [Ibanez SRMS625EX bass](guitars/ibanez-srms625ex.md) | [SRMS series bass manual (PDF)](guitars/manuals/ibanez-srms-series-bass.pdf) |
 
-[Compare all three instruments](guitars/comparison.md)
+[Compare all three instruments](guitars/comparison.md) · [String packs](guitars/string-packs.md)
 
 ## Rebuild the PDFs
 

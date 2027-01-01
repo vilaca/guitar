@@ -123,6 +123,8 @@ The page's TUNING field says "B-E 7 string". That matches **B standard**, thicke
 
 The page gives gauges only. The note names and octaves follow from "B standard" and the usual 7-string register.
 
+See [`string-packs.md`](string-packs.md) for the string packs on hand and tension estimates for B standard, drop A and drop F.
+
 ## Price
 
 As displayed on 2026-11-21, in US dollars: list price $1,699.00, current price **$1,399.00**. The page says prices include applicable taxes, customs duties and shipping, with no extra charges on delivery. It may show another currency to other visitors.
