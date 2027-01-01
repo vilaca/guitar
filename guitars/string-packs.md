@@ -47,6 +47,7 @@ Gauges run string 1 (thinnest) to the last string.
 | Ernie Ball 7-String Skinny Top Heavy Bottom Slinky | 2615 | 7 | .010 .013 .017 .030 .042 .052 .062 | .030 / .042 / .052 / .062 |
 | D'Addario NYXL 8-String Light Top Heavy Bottom | NYXL1074 | 8 | .010 .013 .017 .030 .042 .054 .064 .074 | .030 / .042 / .054 / .064 (.074 is the 8th) |
 | D'Addario XL Regular Light | EXL110 | 6 | .010 .013 .017 .026 .036 .046 | .026 / .036 / .046 (no 7th string) |
+| La Bella HRS-73 (nickel plated steel, 7-string 10–64) | HRS-73 | 7 | .010 .013 .017 .030 .042 .052 .064 | .030 / .042 / .052 / .064 |
 
 ## Singles
 
@@ -59,6 +60,7 @@ Gauges run string 1 (thinnest) to the last string.
 
 | Pack | Strings 4–7 | Difference |
 | --- | --- | --- |
+| La Bella HRS-73 | .030 / .042 / .052 / .064 | Identical to the current strings |
 | Ernie Ball 2615 | .030 / .042 / .052 / .062 | Same on strings 4–6, string 7 is .002 thinner |
 | D'Addario NYXL1074 | .030 / .042 / .054 / .064 | Same on strings 4, 5 and 7, string 6 is .002 thicker |
 | NW064 (single) | string 7: .064 | Same gauge as the current string 7 |
@@ -66,7 +68,7 @@ Gauges run string 1 (thinnest) to the last string.
 | EXL110 | .026 / .036 / .046 | Thinner, and has no string 7 |
 | NYNW024 (single) | .024 | Thinner than any of strings 4–7; no position for it on this guitar |
 
-- **Closest sets:** the 2615 and the NYXL1074 are each within .002 of the current thick strings on every position. Going by gauge alone, the tremolo balance and nut slots should not need changes (an inference; no source gives the slot sizes).
+- **Closest sets:** the HRS-73 has the same gauges as the current set, so every "current gauge" tension below applies to it. The 2615 and the NYXL1074 are each within .002 of the current thick strings on every position. Going by gauge alone, the tremolo balance and nut slots should not need changes (an inference; no source gives the slot sizes).
 - **Lighter sets:** the 2621 and EXL110 are thinner. The repo's estimate is that G standard already leaves the plain strings slack (see [`comparison.md`](comparison.md)), and thinner wound strings add to that.
 - **NYXL1074 on a 7-string:** its strings 1–7 (.010 to .064) cover a 7-string; the .074 is the 8th. The set is listed as optimised for a 27" scale, and the XPTB720 is 25.5", so tension at the same gauges is lower.
 - **Heaviest string on hand:** the .074 from the NYXL1074 (the 8th string). It is not used on a 7-string. Whether the locking nut slot takes it isn't stated; the slot is likely sized for the factory .064 (inference).
@@ -79,6 +81,7 @@ Gauges run string 1 (thinnest) to the last string.
 | Ernie Ball 2621 | .026 / .036 / .046 / .056 | Strings 4–6 are .002 to .004 thicker; string 7 is .006 thinner |
 | EXL110 | .026 / .036 / .046 | Same as the 2621's strings 4–6; no 7th string |
 | NW064 (single) | .064 | .002 thicker than string 7 |
+| La Bella HRS-73 | .030 / .042 / .052 / .064 | Strings 4–6 are .006 to .010 thicker; string 7 is .002 thicker |
 | Ernie Ball 2615 | .030 / .042 / .052 / .062 | Strings 4–6 are .006 to .010 thicker; string 7 is the same |
 | D'Addario NYXL1074 | .030 / .042 / .054 / .064 | Strings 4–6 are .006 to .010 thicker; string 7 is .002 thicker |
 
@@ -195,7 +198,7 @@ Singles not on hand that would fill gaps found in the tension estimates above. C
 - **Unit weights:** .070 is interpolated between D'Addario's published .064 and .074. .078 is extrapolated past the .074, so its tension is less certain. D'Addario's [String Tension Pro](https://www.daddario.com/string-tension-pro/) gives its own figures.
 - **.070:** covers both guitars. On the XPTB720 it sits between the .064 and .074 in G standard. On the Solar it matches the current string 7 tension in drop A. Whether it fits the nut slot isn't stated by any source; the slots are likely sized for the factory gauges (inference).
 - **.078:** matters only for drop F, where string 7 falls from G1 or B1 to F1. It is the heaviest D'Addario NYXL single found (NYNW078). Matching the Solar's current string 7 tension in drop F would take about .088, and no .084 or .088 NYXL or XT single turned up in the search.
-- **Spares:** there is one each of .030, .042, .054 and .074 (a single NYXL1074 set) and two of .064 (that set plus the NW064 single). A broken string in the first four has no spare.
+- **Spares:** there is one each of .054 and .074 (the NYXL1074), two each of .030 and .042 (the NYXL1074 and the HRS-73), one .052 (the HRS-73), and three of .064 (the NYXL1074, the NW064 single and the HRS-73). A broken .054 or .074 has no spare.
 
 ## Bass strings
 
@@ -214,6 +217,7 @@ Singles not on hand that would fill gaps found in the tension estimates above. C
 - Ernie Ball 2621: [zZounds](https://www.zzounds.com/item--ERN2621), [Thomann](https://www.thomann.de/ie/ernie_ball_2621.htm), [Kirstein](https://www.kirstein.de/en/Strings-for-Electric-Guitar/Ernie-Ball-2621-Regular-Slinky-7-String.html)
 - Ernie Ball 2615: [Ernie Ball](https://ca.ernieball.com/guitar-strings/electric-guitar-strings/slinky-nickel-wound-electric-guitar-strings/7-string), [Sweetwater](https://www.sweetwater.com/store/detail/EB2615--ernie-ball-2615-skinny-top-heavy-bottom-slinky-7-string-nickel-wound-electric-guitar-string-010-062), [GAK](https://www.gak.co.uk/en/ernie-ball-2615-skinny-top-heavy-bottom-electric-10-62/954864)
 - D'Addario NYXL1074: [D'Addario](https://www.daddario.com/en-de/collections/light-gauge-electric-guitar-strings/products/nyxl1074-nyxl-electric-guitar-strings-nickel-wound-8-string-electric-guitar-strings-light-top-heavy-bottom-10-74), [Musician's Friend](https://www.musiciansfriend.com/accessories/daddario-nyxl1074-8-string-light-top-heavy-bottom-nickel-wound-electric-guitar-strings-10-74)
+- La Bella HRS-73: [Thomann](https://www.thomann.co.uk/la_bella_hrs_73.htm), [Strings by Mail](https://www.stringsbymail.com/la-bella-hrs-73-nickel-plated-steel-7-string-10-64-23884.html)
 - D'Addario EXL110: [D'Addario](https://www.daddario.com/products/guitar/electric-guitar/xl-nickel/exl110-nickel-wound-regular-light-10-46/), [zZounds](https://www.zzounds.com/item--DADEXL110)
 - D'Addario NYNW070, NYNW074 and NYNW078 singles (listings read 2027-01-01): [musicstore.de NYNW070](https://www.musicstore.de/en_NL/EUR/D-Addario-NYNW070-Single-String-Nickel-Wound/art-GIT0038432-000), [NYNW074](https://www.musicstore.de/en_DE/EUR/D-Addario-NYNW074-Single-String-Nickel-Wound/art-GIT0038434-000), [NYNW078](https://www.musicstore.de/en_DE/EUR/D-Addario-NYNW078-Single-String-Nickel-Wound/art-GIT0038436-000)
 - D'Addario NYNW024 and NYNW064: [Thomann NYNW024](https://www.thomannmusic.com/daddario_nynw024_single_string.htm), [Thomann NYNW064](https://www.thomannmusic.com/daddario_nynw064_single_string.htm)
