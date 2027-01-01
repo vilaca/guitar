@@ -45,8 +45,10 @@ heading(p,'Standard reference tunings')
 grid(p,['Instrument or layout','Open notes','Semitones'],[
  tuning('6-string standard','E A D G B E',[5,5,5,4,5]),
  tuning('Solar A1.7ROP-29+ (B standard)','B E A D G B E',[5,5,5,5,4,5]),
+ tuning('Solar A1.7ROP-29+ (drop A)','A E A D G B E',[7,5,5,5,4,5]),
  tuning('Xiphos XPTB720 (A standard, factory)','A D G C F A D',[5,5,5,5,4,5]),
  tuning('Xiphos XPTB720 (G standard, current setup)','G C F Bb Eb G C',[5,5,5,5,4,5]),
+ tuning('Xiphos XPTB720 (drop F)','F C F Bb Eb G C',[7,5,5,5,4,5]),
  tuning('8-string standard','F# B E A D G B E',[5,5,5,5,5,4,5])],[2.5,1.65,1.45])
 para(p,'In B standard the 4-semitone gap is G to B. It helps familiar open chords and their movable barre forms. All-fourths tuning removes that exception, making shapes transfer consistently across string groups; many smaller chord voicings remain practical in either system.')
 
